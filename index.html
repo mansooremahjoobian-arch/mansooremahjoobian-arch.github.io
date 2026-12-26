@@ -17,12 +17,13 @@ header{border-bottom:1px solid var(--line)}
 header a{font-size:.87rem;font-weight:650}
 nav{display:flex;gap:1.4rem;flex-wrap:wrap}
 .brand{text-decoration:none}
-.hero{padding-block:clamp(3.2rem,7vw,6.6rem);display:grid;grid-template-columns:1.5fr 1fr;gap:3rem;align-items:end}
+.hero{padding-block:clamp(3.2rem,7vw,6.6rem);display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(1.7rem,5vw,5rem);align-items:center}
 h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.02;margin:0}
 h1{font-size:clamp(2.9rem,6.5vw,6.6rem);letter-spacing:-.072em}
 h2{font-size:clamp(2.4rem,5vw,4.4rem);letter-spacing:-.055em}
 h3{font-size:clamp(1.7rem,4vw,2.55rem);letter-spacing:-.045em}
 .eyebrow{font-size:.82rem;font-weight:750;color:var(--wine);margin:0 0 .85rem}
+.portrait{display:block;width:min(100%,230px);aspect-ratio:1;object-fit:cover;border-radius:48% 48% 8px 8px;border:1px solid var(--line);margin:0 0 1.4rem}
 .intro p,.project p{color:var(--muted)}
 .intro p{margin:0 0 1.25rem;max-width:37ch;font-size:1.05rem}
 .intro a,.project a{font-weight:700;color:var(--wine)}
@@ -54,7 +55,7 @@ footer{border-top:1px solid var(--line);color:var(--muted)}
 <main id="top" class="wrap">
 <section class="hero" aria-labelledby="name">
 <div><p class="eyebrow">Data &amp; BI · Pricing · Logistics</p><h1 id="name">Pricing, data &amp;<br>operations.</h1></div>
-<div class="intro"><p>I’m Mansoore Mahjoobian. My work spans pricing analysis for online travel, BI reporting and technical project planning.</p><a href="#work">View selected work ↓</a></div>
+<div class="intro"><img class="portrait" src="https://avatars.githubusercontent.com/u/364620658?v=4&amp;s=460" width="230" height="230" alt="Mansoore Mahjoobian" decoding="async" referrerpolicy="no-referrer"><p>I’m Mansoore Mahjoobian. My work spans pricing analysis for online travel, BI reporting and technical project planning.</p><a href="#work">View selected work ↓</a></div>
 </section>
 <section class="projects" id="work" aria-labelledby="projects-heading">
 <h2 id="projects-heading">Selected work</h2>
@@ -82,8 +83,11 @@ footer{border-top:1px solid var(--line);color:var(--muted)}
 <section class="section" id="experience" aria-labelledby="experience-title"><div class="split">
 <h2 id="experience-title">Experience</h2>
 <div>
+<article class="entry"><time datetime="2024-03">2024–2026</time><div><h3>Student Team Member</h3><p><strong>KFC · Berlin</strong><br>Handled customer orders and payments at the counter and drive-through and coordinated with the team during busy shifts.</p></div></article>
 <article class="entry"><time datetime="2020-05">2020–2022</time><div><h3>Project &amp; Planning Manager</h3><p><strong>Saramad Sanat Rashin Mehr</strong><br>Tracked project milestones and risks, coordinated with suppliers and internal teams, and reported progress to management.</p></div></article>
-<article class="entry"><time datetime="2018-05">2018–2020</time><div><h3>Pricing Analyst &amp; Junior BI Developer</h3><p><strong>Snapptrip</strong><br>Analyzed bookings, sales and demand, worked with hotel-chain management on online sales, and prepared and validated SQL reporting data.</p></div></article>
+<article class="entry"><time datetime="2020-01">2020</time><div><h3>Junior BI Developer</h3><p><strong>Snapptrip</strong><br>Prepared and validated reporting data with SQL and PostgreSQL, supported ETL workflows and maintained recurring reports and dashboards.</p></div></article>
+<article class="entry"><time datetime="2018-05">2018–2019</time><div><h3>Pricing Analyst</h3><p><strong>Snapptrip</strong><br>Analyzed booking, sales and demand trends and coordinated online sales directly with hotel-chain management.</p></div></article>
+<article class="entry"><time datetime="2015-12">2015–2016</time><div><h3>After-Sales Customer Service Representative</h3><p><strong>Bosch Caspian Service · Tehran</strong><br>Coordinated customer repair cases and registered spare-parts orders for repairs up to the pre-customs stage.</p></div></article>
 </div></div></section>
 <section class="section" id="contact" aria-labelledby="contact-title"><div class="split">
 <h2 id="contact-title">Contact</h2><div><p>I’m interested in roles in data analytics, business intelligence, pricing and logistics.</p><div class="contact-links"><a href="https://www.linkedin.com/in/mansoore-m-52bbab135/">Message me on LinkedIn ↗</a><a href="https://github.com/mansooremahjoobian-arch">GitHub ↗</a></div></div>
