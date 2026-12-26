@@ -44,6 +44,11 @@ h3{font-size:clamp(1.7rem,4vw,2.55rem);letter-spacing:-.045em}
 .entry:first-child{padding-top:0;border-top:0}
 .entry time{color:var(--wine);font-size:.84rem;font-weight:650}
 .entry h3{font-size:1.6rem;margin-bottom:.6rem}
+.credentials{display:grid;grid-template-columns:1fr 1fr;gap:1.75rem}
+.credentials h3{font-size:1.6rem;margin-bottom:.75rem}
+.credentials ul{padding-left:1.15rem;margin:0;color:var(--muted)}
+.credentials li+li{margin-top:.55rem}
+@media(max-width:680px){.credentials{grid-template-columns:1fr}}
 .contact-links{display:flex;flex-wrap:wrap;gap:1.3rem;font-weight:700;color:var(--wine)}
 @media(max-width:680px){.section .split,.entry{grid-template-columns:1fr;gap:1rem}}
 footer{border-top:1px solid var(--line);color:var(--muted)}
@@ -51,7 +56,7 @@ footer{border-top:1px solid var(--line);color:var(--muted)}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="#top">Mansoore Mahjoobian</a><nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap"><a class="brand" href="#top">Mansoore Mahjoobian</a><nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#education-skills">Education &amp; Skills</a><a href="#contact">Contact</a></nav></div></header>
 <main id="top" class="wrap">
 <section class="hero" aria-labelledby="name">
 <div><p class="eyebrow">Data &amp; BI · Pricing · Logistics</p><h1 id="name">Pricing, data &amp;<br>operations.</h1></div>
@@ -88,6 +93,21 @@ footer{border-top:1px solid var(--line);color:var(--muted)}
 <article class="entry"><time datetime="2020-01">2020</time><div><h3>Junior BI Developer</h3><p><strong>Snapptrip</strong><br>Prepared and validated reporting data with SQL and PostgreSQL, supported ETL workflows and maintained recurring reports and dashboards.</p></div></article>
 <article class="entry"><time datetime="2018-05">2018–2019</time><div><h3>Pricing Analyst</h3><p><strong>Snapptrip</strong><br>Analyzed booking, sales and demand trends and coordinated online sales directly with hotel-chain management.</p></div></article>
 <article class="entry"><time datetime="2015-12">2015–2016</time><div><h3>After-Sales Customer Service Representative</h3><p><strong>Bosch Caspian Service · Tehran</strong><br>Coordinated customer repair cases and registered spare-parts orders for repairs up to the pre-customs stage.</p></div></article>
+</div></div></section>
+<section class="section" id="education-skills" aria-labelledby="education-skills-title"><div class="split">
+<h2 id="education-skills-title">Education &amp; Skills</h2>
+<div class="credentials">
+<div><h3>Education</h3>
+<ul>
+<li><strong>M.Sc. Strategic Management in Logistics</strong><br>bbw Hochschule, Berlin · In progress</li>
+<li><strong>B.Sc. Electrical and Electronics Engineering</strong><br>K. N. Toosi University of Technology, Tehran · 2015</li>
+</ul></div>
+<div><h3>Skills</h3>
+<ul>
+<li><strong>Data:</strong> SQL (advanced), PostgreSQL, Python (intermediate)</li>
+<li><strong>BI:</strong> Power BI, Tableau, Excel, KPI reporting and dashboards</li>
+<li><strong>Business:</strong> Pricing analysis, logistics and project planning</li>
+</ul></div>
 </div></div></section>
 <section class="section" id="contact" aria-labelledby="contact-title"><div class="split">
 <h2 id="contact-title">Contact</h2><div><p>I’m interested in roles in data analytics, business intelligence, pricing and logistics.</p><div class="contact-links"><a href="https://www.linkedin.com/in/mansoore-m-52bbab135/">Message me on LinkedIn ↗</a><a href="https://github.com/mansooremahjoobian-arch">GitHub ↗</a></div></div>
