@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Industrial Project Performance &amp; Cost Control | Mansoore Mahjoobian</title>
+<meta name="description" content="Earned value management case study using a Power BI project source, DAX measures and interactive web preview for eight fictional industrial projects.">
+<link rel="canonical" href="https://mansooremahjoobian-arch.github.io/projects/industrial-pmo.html">
+<meta name="theme-color" content="#f8f5ed"><link rel="stylesheet" href="../assets/case.css"><link rel="stylesheet" href="../assets/pmo.css">
+<script defer src="../assets/pmo-data.js"></script><script defer src="../assets/pmo.js"></script></head>
+<body><header><div class="wrap"><a class="brand" href="../index.html">Mansoore Mahjoobian</a><nav aria-label="Main"><a href="../index.html#work">Selected work</a><a href="https://github.com/mansooremahjoobian-arch/industrial-pmo-powerbi">GitHub ↗</a></nav></div></header>
+<main class="wrap">
+<section class="hero"><p class="eyebrow">Power BI project source · DAX · Power Query · PMO</p><h1>Industrial project performance &amp; cost control.</h1>
+<p class="lede">A portfolio-level earned value analysis: identify the projects that need intervention and quantify potential cost exposure before completion.</p>
+<div class="actions"><a class="button" href="#dashboard">Explore dashboard ↓</a><a href="https://github.com/mansooremahjoobian-arch/industrial-pmo-powerbi">Power BI source &amp; code ↗</a></div>
+<p class="note">Independent case study · 8 fictional projects · January–June 2026 · EUR. This is a browser-based preview of the calculations, not an embedded Power BI Service report. The editable Power BI project source is available on GitHub; Desktop validation is pending.</p></section>
+<section class="section dashboard" id="dashboard"><div class="section-head"><div><p class="eyebrow">Performance dashboard</p><h2>Portfolio health</h2></div><p>Change the reporting month or filter by workstream and project.</p></div>
+<div class="pmo-controls"><label>As of month<select id="month"></select></label><label>Workstream<select id="stream"><option value="">All workstreams</option></select></label><label>Project<select id="project"><option value="">All projects</option></select></label><button id="reset" type="button">Reset filters</button></div>
+<div class="pmo-metrics" aria-live="polite">
+<div><span>Approved budget (BAC)</span><strong id="bac">—</strong><small>Full project baseline</small></div>
+<div><span>Earned value to date</span><strong id="ev">—</strong><small id="progress">—</small></div>
+<div><span>Cost performance (CPI)</span><strong id="cpi">—</strong><small>EV / actual cost</small></div>
+<div><span>Schedule performance (SPI)</span><strong id="spi">—</strong><small>EV / planned value</small></div>
+<div><span>Forecast cost overrun</span><strong id="overrun">—</strong><small id="eac">—</small></div>
+<div><span>Flagged projects</span><strong id="risk">—</strong><small>CPI or SPI below 0.90</small></div>
+</div>
+<p id="insight" class="insight" aria-live="polite"></p>
+<div class="pmo-chart-grid">
+<article class="panel trend-panel"><div class="plot-title"><h3>Cumulative value &amp; cost</h3><span>EUR millions</span></div><div class="legend"><span><i class="pv"></i> Planned value</span><span><i class="ev"></i> Earned value</span><span><i class="ac"></i> Actual cost</span></div><svg id="trend" viewBox="0 0 640 290" role="img" aria-label="Cumulative value and cost by reporting month"></svg><p class="note" id="chart-note"></p></article>
+<article class="panel"><div class="plot-title"><h3>Forecast exposure</h3><span>EUR</span></div><div id="variances"></div><p class="note">Forecast EAC minus approved budget; a negative amount indicates forecast underrun. Bars are scaled to the largest absolute value in the selection.</p></article>
+</div>
+<div class="section-head table-head"><h3>Project exception register</h3><p>Sorted by largest forecast overrun.</p></div>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Project performance table"><table><thead><tr><th scope="col">Project / workstream</th><th scope="col">BAC</th><th scope="col">PV</th><th scope="col">EV</th><th scope="col">AC</th><th scope="col">CPI</th><th scope="col">SPI</th><th scope="col">Forecast EAC</th><th scope="col">Status</th></tr></thead><tbody id="register"></tbody></table></div>
+</section>
+<section class="section split"><h2>Model &amp; methods</h2><div>
+<p>Three tables form a star schema: a project dimension, a reporting-period dimension and 48 incremental progress records. Power Query M imports the data; explicit DAX measures compute cumulative PV, EV and AC as of the selected period, then derive cost and schedule efficiency.</p>
+<div class="model" aria-label="Star schema: Projects and Periods filter Progress"><div><strong>Projects</strong><small>8 rows · budget baseline</small></div><div class="join">1 → *</div><div class="fact"><strong>Progress</strong><small>48 monthly project rows</small></div><div class="join">* ← 1</div><div><strong>Periods</strong><small>6 month rows</small></div></div>
+<p>Portfolio CPI and SPI are weighted implicitly by their denominators. Forecast EAC is calculated per project as BAC / CPI and then summed. This assumes observed cost efficiency persists. The illustrative risk threshold is 0.90, not a universal standard.</p>
+<p>The schedule variance is in budgeted euros, not days. Synthetic data demonstrates the method rather than claiming real-world results or causes.</p>
+</div></section>
+<section class="section split"><h2>Power BI project</h2><div><p>Download the repository to explore the editable PBIP project, report definition, semantic model, 15 DAX measures, embedded M data, CSV inputs and Python validation. The source has been structurally checked and the numbers reconciled independently; native Desktop rendering and refresh still require verification on Windows.</p><div class="actions"><a class="button" href="https://github.com/mansooremahjoobian-arch/industrial-pmo-powerbi">Open repository ↗</a><a href="https://github.com/mansooremahjoobian-arch/industrial-pmo-powerbi/tree/main/PowerBI">View Power BI files ↗</a></div></div></section>
+</main><footer><div class="wrap"><a href="../index.html#work">← Selected work</a><span>Mansoore Mahjoobian</span></div></footer></body></html>

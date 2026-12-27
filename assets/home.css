@@ -66,3 +66,7 @@ footer{border-top:1px solid var(--line);color:var(--muted)}
 .project:nth-child(3) .chart{background:#e8ddd7}
 @media(min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.15rem}.project{padding:1.25rem}.project h3{font-size:clamp(1.6rem,2.4vw,2.2rem)}.project .project-links{gap:.5rem}.project .project-links a{font-size:.82rem}}
 @media(min-width:681px) and (max-width:999px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Four selected projects: balanced two-by-two grid. */
+.project:nth-child(4) .chart{background:#e0e8df}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}.project{padding:1.65rem}.project h3{font-size:clamp(1.8rem,3vw,2.5rem)}}
