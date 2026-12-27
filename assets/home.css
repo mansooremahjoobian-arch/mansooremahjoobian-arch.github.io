@@ -70,3 +70,12 @@ footer{border-top:1px solid var(--line);color:var(--muted)}
 /* Four selected projects: balanced two-by-two grid. */
 .project:nth-child(4) .chart{background:#e0e8df}
 @media(min-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}.project{padding:1.65rem}.project h3{font-size:clamp(1.8rem,3vw,2.5rem)}}
+
+/* Additional experience is intentionally subordinate to professional roles. */
+.additional-experience{margin-top:1.75rem;padding-top:1.35rem;border-top:1px solid var(--line)}
+.additional-experience>h3{font-size:1.45rem;color:var(--ink);margin-bottom:1.1rem}
+.additional-experience .entry:first-of-type{border-top:0;padding-top:0}
+.additional-experience .entry h3{font-size:1.17rem;font-weight:600;letter-spacing:-.02em;margin-bottom:.3rem}
+.additional-experience .entry p{font-size:.92rem;margin-bottom:0}
+.additional-experience .entry{padding-block:.85rem}
+.additional-experience .entry .additional-role{color:var(--muted);margin:0}
