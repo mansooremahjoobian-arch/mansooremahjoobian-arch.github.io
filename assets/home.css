@@ -79,3 +79,15 @@ footer{border-top:1px solid var(--line);color:var(--muted)}
 .additional-experience .entry p{font-size:.92rem;margin-bottom:0}
 .additional-experience .entry{padding-block:.85rem}
 .additional-experience .entry .additional-role{color:var(--muted);margin:0}
+
+/* The personal gallery lives on its own page, independent of the professional portfolio. */
+.gallery-link{color:var(--wine);font-weight:650}
+nav a[aria-current="page"]{color:var(--wine);text-decoration-thickness:2px}
+.gallery-intro{padding-block:clamp(2.6rem,6.5vw,5rem) 2rem;border-bottom:1px solid var(--line)}
+.gallery-back{display:inline-block;margin-bottom:1.2rem;color:var(--wine);font-size:.88rem;font-weight:650}
+.gallery-intro h1{max-width:16ch;font-size:clamp(3rem,7vw,6.3rem)}
+.gallery-collection{padding-block:1.5rem 4rem}
+.gallery-collection .photo-grid{margin-top:0;gap:2.4rem 1.75rem}
+.photo-open{display:block;text-decoration:none}
+.photo-open:hover{outline:2px solid var(--line);outline-offset:3px}
+.gallery-collection .gallery-photo img{max-height:34rem;aspect-ratio:4/3;object-fit:contain;display:block;width:100%;height:auto}
